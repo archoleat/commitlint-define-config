@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.1.7](https://github.com/archoleat/commitlint-define-config/compare/v1.1.6...v1.1.7) (2026-12-01)
+
+### Documentation
+
+* explain Node regression test entry points ([c2f5d2f](https://github.com/archoleat/commitlint-define-config/commit/c2f5d2f5ac87ee7c02e87f7023c4d514e38a8723))
+
 ## [1.1.6](https://github.com/archoleat/commitlint-define-config/compare/v1.1.5...v1.1.6) (2026-11-09)
 
 ### Bug Fixes
