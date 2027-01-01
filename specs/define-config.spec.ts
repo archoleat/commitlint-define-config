@@ -1,7 +1,6 @@
+import type { UserConfig } from '@commitlint/types';
 import { describe, test as spec } from 'bun:test';
 import { expectTypeOf } from 'expect-type';
-
-import type { UserConfig } from '@commitlint/types';
 
 import { defineConfig } from '#src/index.ts';
 
